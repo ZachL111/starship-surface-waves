@@ -1,0 +1,4 @@
+flight,time_ut,minutes_after,latitude,longitude,magnitude,matching_earthquake,passed_quality_check
+4,2024-06-06T13:15:40,25.7,-8.85,116.60,3.84,us7000mqpy,False
+8,2025-03-07T00:02:40,32.1,23.02,-78.70,3.21,,False
+10,2025-08-27T00:10:40,40.6,-24.72,-175.42,4.52,us7000qr7s,True

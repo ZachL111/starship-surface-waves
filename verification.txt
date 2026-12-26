@@ -1,0 +1,131 @@
+Section 3. Search for a source
+  [PASS] 16 flights, 12 of them test flights; 54 stations, 48 to 54 of them with a record of a flight; 6653
+         comparison times, 377 to 422 per flight
+    flight; lift-off (UT); source (UT); minutes after lift-off; latitude; longitude; uncertainty (km);
+    score; p; distance outside the limits (km); amplitude ahead (nm); amplitude behind (nm)
+     1  2023-04-20T13:33:09  2023-04-20T13:43:50  10.7  26.0  -78.0  1120  0.13  1.0000  613  25  18
+     2  2023-11-18T13:02:53  2023-11-18T13:17:50  14.9  25.0  -86.0  50  0.59  0.0024  0  198  25
+     3  2024-03-14T13:25:00  2024-03-14T13:37:30  12.5  22.5  -92.0  300  0.34  1.0000  24  270  15
+     4  2024-06-06T12:50:00  2024-06-06T13:03:10  13.2  22.5  -91.0  590  0.32  0.0095  0  248  24
+     5  2024-10-13T12:25:00  2024-10-13T12:40:20  15.3  24.0  -85.0  120  0.34  0.0048  0  247  16
+     6  2024-11-19T22:00:00  2024-11-19T22:15:10  15.2  24.0  -85.5  200  0.35  0.0024  0  244  16
+     7  2025-01-16T22:37:00  2025-01-16T22:54:00  17.0  23.5  -78.0  60  0.64  1.0000  652  107  72
+     8  2025-03-06T23:30:31  2025-03-06T23:46:50  16.3  25.0  -84.0  70  0.53  1.0000  24  152  31
+     9  2025-05-27T23:36:29  2025-05-27T23:52:30  16.0  26.0  -84.5  460  0.29  0.0024  0  235  43
+    10  2025-08-26T23:30:03  2025-08-26T23:46:00  15.9  23.0  -85.0  470  0.37  0.0048  0  231  18
+    11  2025-10-13T23:23:45  2025-10-13T23:39:40  15.9  23.0  -85.5  300  0.37  0.0024  0  231  18
+    12  2026-05-22T22:30:20  2026-05-22T22:45:30  15.2  22.0  -84.5  190  0.54  1.0000  59  94  36
+    13  2026-07-24T22:51:00  2026-07-24T23:05:00  14.0  23.5  -89.0  120  0.28  0.0049  0  146  43
+    14  2026-09-28T12:48:59  2026-09-28T13:01:20  12.3  24.0  -91.5  50  0.64  0.0024  0  193  25
+    15  2026-11-13T22:47:36  2026-11-13T23:01:50  14.2  23.5  -86.0  120  0.56  0.0024  0  193  27
+    16  2026-12-21T21:13:57  2026-12-21T21:28:10  14.2  24.0  -86.0  80  0.55  0.0026  0  177  34
+  [PASS] 16 of 16 rows of Table 1 follow from the seismograms
+  [PASS] 8 of 12 test flights meet the criteria: 4, 5, 6, 9, 10, 11, 13, 15
+  [PASS] so do Flights 2, 14, 16, but not Flight 1, whose score of 0.13 is reached at 286 of 419 comparison
+         times
+  [PASS] Flights 3, 8 and 12 miss the limits by 24, 24 and 59 km, Flight 4 keeps them by 8 km
+  [PASS] with limits wider by 100 km 11 of 12 test flights would meet the criteria, all but Flight 7
+  [PASS] with distances on the ellipsoid of the Earth instead of a sphere 7 of 12, with the wider limits 10;
+         the sources of Flights 4, 3, 8 and 12 then lie 47, 210, 24 and 81 km outside the limits
+  [PASS] without regard to the place 1 to 25 comparison times reach the scores of these flights, 25 of 410
+         that of Flight 13
+  [PASS] 6 of 3342 comparison times reach the score of the passing flight of their week inside the limits
+  [PASS] 1089 comparison times searched again: scores differ by 0.018 at most, place and minute are the same
+         at 1034
+  [PASS] 4 of 400 other minutes of the launch days would meet them, 2 on the day of Flight 9 and 2 on the day
+         of Flight 13, all within 43 minutes after distant earthquakes
+  [PASS] earthquake of magnitude 6.1 off Cuba: found 165 km from its place, -17 s from its time
+  [PASS] earthquake of magnitude 4.9 off Cuba: found 29 km from its place, +2 s from its time
+
+Section 4. The waves
+  [PASS] the eight flights: 5.5 to 15.7 times larger ahead than behind in seven, 3.4 times in Flight 13, 3 or
+         more in 8
+  [PASS] the same at 536 comparison times of these flights: median 0.8, 3 or more at 1, at most 0.5 times the
+         ratio of the flight
+  [PASS] waves above three times the noise in seven of these flights: in 57 of 61 records ahead and 23 of 130
+         behind
+  [PASS] the two earthquakes off Cuba: 1.0 to 1.6 times towards 90 to 110 degrees, 1.6 and 4.6 times towards
+         80 degrees
+  [PASS] these and 15 other regional earthquakes: 3 or more in 3 of 190 directions, at most 4.6
+  [PASS] divided station by station by the earthquakes: 3.6 to 11.4 times in seven flights, 1.5 to 1.8 in
+         Flight 13
+  [PASS] like earthquakes of magnitude 4.7 to 4.9 ahead and 3.8 to 4.4 over all stations; the two scales
+         differ by 0.4
+  [PASS] Flights 3 to 6 and 9 to 11: correlation 0.94 to 0.98 in 21 pairs at 9 stations, 768 to 3305 km away
+  [PASS] Flights 6, 10 and 16 with 576 comparison times: at most 0.57
+  [PASS] Flight 8 with the seven 0.82 to 0.87, Flights 15 and 16 0.95; Flights 12 and 13 with any other at
+         most 0.44
+  [PASS] 50 s waves cross these stations at 3.76 to 3.81 km/s
+  [PASS] the seven are shifted by up to 32.5 s to match; KVTX, at -171 degrees and 187 km from the launch
+         site, moves 38 to 128 s before the wave is due
+  [PASS] the climb of Flight 7 at 3 stations before the wave of the listed event and at 3 behind it:
+         correlation 0.83 to 0.87 with the seven, 719 comparison times at most 0.67 with Flights 6 and 10
+  [PASS] Lamont-Doherty entry 2026-09-28T13:01:44, magnitude 5.0: 12.8 minutes after Flight 14, 81 km from the
+         place in Table 1
+  [PASS] Lamont-Doherty entry 2026-12-21T21:28:08, magnitude 5.0: 14.2 minutes after Flight 16, 230 km from
+         the place in Table 1
+  [PASS] 104 archived copies of the list and the page of 24 December 2026 cover only Flights 14 and 16
+  [PASS] they hold 5660 different events, 2 of them in the Gulf of Mexico
+  [PASS] USGS list of 2024 and 2025: 0 entries 10 to 20 minutes after Flights 3 to 11; it holds 6 of 282
+         earthquakes of magnitude 4.0 to 4.2 and 65 of 112 of 4.8 to 5.0
+  [PASS] 1 of its 3 entries within an hour after these lift-offs matches no earthquake and failed its quality
+         check: magnitude 3.21 at 23.02 N 78.70 W, 32.1 minutes after Flight 8
+
+Section 5. Other explanations and the cause
+  [PASS] 190 regional earthquakes of magnitude 4.3 or more: none from 43 minutes before to 87 minutes after a
+         lift-off
+  [PASS] distant earthquakes before a lift-off: magnitude 5.9 by 102 minutes (Flight 4), magnitude 5.8 by 97
+         minutes (Flight 9), magnitude 6.0 by 73 minutes (Flight 13), magnitude 5.5 by 27 minutes (Flight 16)
+  [PASS] the waves of the first two had passed all stations 46 and 73 minutes before lift-off
+  [PASS] highest scores elsewhere and how many of 1089 comparison times reach them: launch site 0.17 (56),
+         stage separation 0.14 (99), returning booster 0.14 (101)
+  [PASS] the engines ran 20 to 33 s longer in Flights 9 to 11 than in Flights 3 to 6, and the waves came 22.5
+         to 32.5 s later
+  [PASS] the engines began to fail 53 to 81 s earlier in Flights 7 and 8 than they stopped in Flights 9 to 11,
+         and the waves, compared in steps of 2.5 s, came 0.0 s from theirs
+  [PASS] the shock wave of the climb moves over the sea at 2.1 km/s 400 km from the site and at 5.3 km/s at
+         1000 km
+  [PASS] equal pushes along the course at these times give 50 s waves 20 times larger ahead than behind, for
+         phase velocities of 3.85 to 4.05 km/s
+  [PASS] origins of the eight flights: 1.4 minutes before to 0.1 minutes after its arrival; from 2 before to 1
+         after also 414 of 1326 comparison times
+  [PASS] 5 of these origins are more than half a minute before it
+  [PASS] barometers: p of 0.05 or less in 1 of 15 flights, Flight 11 with 0.0151; the window at TEIG opens at
+         minute 23.5
+    Flight 12 4.3 Pa at 21.7 (as clear at 150 of 366 comparison times)
+    Flight 13 1.0 Pa at 19.8 (as clear at 0 of 434 comparison times)
+    Flight 14 1.0 Pa at 20.4 (as clear at 0 of 434 comparison times)
+    Flight 15 1.1 Pa at 20.2 (as clear at 6 of 434 comparison times)
+    Flight 16 1.4 Pa at 20.8 (as clear at 7 of 366 comparison times)
+  [PASS] these are the largest pulses at TEIG, at minute 19 to 22
+  [PASS] noise before these pulses: 1.69 Pa (Flight 12), 0.06 Pa (Flight 13), 0.04 Pa (Flight 14), 0.07 Pa
+         (Flight 15), 0.25 Pa (Flight 16); lowest in Flights 13, 14 and 15
+  [PASS] those of Flights 13, 14 and 15 came 3.1 to 3.7 minutes before the window opened and agree in shape,
+         with correlations of 0.90 and 0.95
+
+Section 6. The event of 16 January 2025 near the Bahamas
+  [PASS] Global CMT entry C202501162254A: magnitude 4.75, surface waves of 81 stations, body waves of 2
+  [PASS] centroid 22:54:13, 22.84 N 76.43 W: 17.2 minutes after the lift-off, 2125 km from the site, 1 km
+         beside the course
+  [PASS] 0.1 degrees of the inclination of 26.4 degrees move the course there by 23 km
+  [PASS] its moment tensor has the principal values -2.16, 82 degrees from the horizontal, and 0.96 and 1.20
+         across it, as listed
+  [PASS] the shock wave of 45 calculated falls reaches the sea there at minute 16.3 to 18.7
+  [PASS] within 0.3 minutes of minute 17.2 if it left the ship 103 to 118 km up, 10.9 to 11.6 minutes after
+         lift-off
+  [PASS] in the published orbit the ship has 5.8 km/s over ground; in level flight the shock wave comes 0.3 to
+         0.7 minutes too early, at climb rates of 0.03 to 0.06 km/s in time
+  [PASS] 2 to 8 Hz, wave over noise: MTDJ 1.7 at 526 km, SDDR 2.3 at 685 km, DWPF 2.6 at 772 km, MSNH 2.6 at
+         462 km, CAPH 2.4 at 562 km; the record of GTBY jumps 58 s before the first wave could arrive
+  [PASS] the record of GTBY has its first jump 13 minutes before the event; that of MSNH is at the end of its
+         range from 97 to 128 s after it, when waves of 4.5 to 4.0 km/s are due (103 to 116 s)
+  [PASS] earthquakes 175 to 796 km from MTDJ and SDDR: 10 or more in 30 of 33 readings, median 56; from 400 km
+         on 23 of 26, median 39; at MSNH and CAPH 2 of 10
+  [PASS] 28 earthquakes of magnitude 4.3 to 4.9: 10 or more in 117 of 148 readings, 2 too few for four in
+         five, 117 of 142 without a dead channel; no readings for DWPF
+  [PASS] Global CMT, 2023-01 to 2026-08: 9415 entries, 364 located by the surface-wave detector; in the region
+         82 and 1
+  [PASS] 1 entry of the region within 40 minutes after one of 13 lift-offs, C202501162254A; the chance for one
+         event at a random time is 1 in 3709, for any of the 82 1 in 45
+
+59 of 59 checks passed

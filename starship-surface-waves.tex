@@ -1,0 +1,528 @@
+% Compile twice with pdfLaTeX or once with Tectonic. All references are embedded below.
+\documentclass[11pt,letterpaper,twoside]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,textwidth=6.26in,textheight=8.75in,centering,
+            headheight=14pt,headsep=18pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{23,55,87}
+\usepackage[colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink,
+    pdfauthor={Zachary J. Lewis},
+    pdftitle={Long-period surface waves from Starship ascents},
+    pdfsubject={Seismology},
+    pdfkeywords={surface waves, Rayleigh waves, rocket launch, Starship, shock wave, Global CMT}]{hyperref}
+\urlstyle{same}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{2.0em}
+\clubpenalty=10000
+\widowpenalty=9000
+\displaywidowpenalty=6000
+\raggedbottom
+\setlength{\belowcaptionskip}{5pt}
+\setlength{\tabcolsep}{5pt}
+
+\theoremstyle{definition}
+\newtheorem{result}{Result}[section]
+\newcommand{\degr}{^\circ}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\makeatletter
+\def\ps@paper{%
+ \def\@oddhead{\normalfont\small\color{ink}\hfil
+    \textsc{Long-period surface waves from Starship ascents}\hfil\llap{\thepage}}%
+ \def\@evenhead{\normalfont\small\color{ink}\rlap{\thepage}\hfil
+    \textsc{Zachary J. Lewis}\hfil}%
+ \let\@oddfoot\@empty\let\@evenfoot\@empty}
+\makeatother
+\pagestyle{paper}
+
+\begin{document}
+
+\thispagestyle{plain}
+\begin{center}
+  {\color{ink}\LARGE\bfseries Long-Period Surface Waves\\[3pt]
+      from Starship Ascents\par}
+  \vspace{1em}
+  {\large Zachary J. Lewis\par}
+  \vspace{.3em}
+  {\small Independent researcher\quad
+     \href{mailto:zachthinksmedia@gmail.com}{\texttt{zachthinksmedia@gmail.com}}\par}
+  \vspace{.65em}
+  {\small December 2026\par}
+\end{center}
+
+\begin{abstract}
+Most ascents of the Starship rocket from Texas excite seismic surface waves of 40 to 75~s
+period. We searched seismograms of about 50 stations for all 16 flights until December 2026.
+Of twelve flights reserved for a test, eight meet criteria fixed before their seismograms
+were opened. These require a source near the course 10 to 17 minutes after lift-off and a
+signal that at most 1 in 100 comparison times show there. The count is not sharp: places are
+uncertain by up to 590~km. In seven of the eight the waves are over five times larger ahead
+than behind. Flights 3 to 6 and 9 to 11 have nearly the same wave. Two magnitude 5.0 events
+listed by the Lamont-Doherty Earth Observatory, on 28 September and 21 December 2026, belong
+to Flights 14 and 16. The magnitude 4.75 event of 16 January 2025 near the Bahamas in the
+Global CMT catalogue is very probably the shock wave of the falling Flight 7 ship. The cause
+of the ascent waves is open. A pressure wave over the sea, proposed for Apollo in 1972,
+would explain the larger waves ahead, but seems late and too weak.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+The Lamont-Doherty Earth Observatory searches seismograms automatically for surface waves
+with periods of 35 to 150~s, which travel thousands of kilometres with little loss, and
+lists their sources with time, place and magnitude \cite{ekstrom2006,ldeolist}. Two events
+of magnitude 5.0 in the Gulf of Mexico, of 28 September 2026, 13:01:44 UT, at $24.25\degr$N,
+$92.25\degr$W and of 21 December 2026, 21:28:08 UT, at $23.75\degr$N, $88.25\degr$W, have no
+matching earthquake in the catalogues. They fall 12.8 and 14.2 minutes after lift-offs of
+the Starship rocket from the coast of Texas. We examine the seismograms around all 16
+Starship flights from April 2023 to December 2026.
+
+\begin{result}\label{res:main}
+In eight of the twelve flights reserved for a test the seismograms point to a source near
+the course of the rocket, 13 to 16 minutes after lift-off. The two Lamont-Doherty events
+belong to Flights 14 and 16. A third event, near the Bahamas in the Global Centroid Moment
+Tensor (CMT) catalogue \cite{dziewonski1981,ekstrom2012}, is very probably the shock wave of
+the Flight 7 ship, lost on 16 January 2025.
+\end{result}
+
+\paragraph{Earlier work.} That a climbing rocket can make surface waves at sea has been
+known since 1972. Donn and Ewing \cite{donn1972} recorded Rayleigh waves, the surface waves
+with vertical motion, at periods of 12 to 25~s in Bermuda, beginning 17 minutes after Apollo
+launches in Florida. They explained them by resonance with the shock cone, which crosses the
+sea surface at the phase velocity of the waves. A later search along the United States coast
+had few positive results \cite{dalins1974}. The shock waves of returning space shuttles also
+passed energy to ocean Rayleigh waves \cite{kanamori1992}, that of the Chelyabinsk meteor
+made Rayleigh waves recorded up to 4000~km away \cite{tauzin2013}, and falling spacecraft
+have been tracked with seismometers \cite{fernando2026}. Seismic stations in the Turks and
+Caicos Islands recorded what may have been a sonic boom when the Flight 7 ship exploded
+\cite{wattles2025}. Starship has been studied with seismometers within 32~km of the launch
+site \cite{villagomez2026} and with infrasound \cite{pilger2026}. We found no earlier report
+of its surface waves at large distance, or of the origin of the two Lamont-Doherty events.
+Of the study behind a similar list of the U.S.\ Geological Survey \cite{yeck2026} we could
+read only the abstract.
+
+\section{Flights and seismograms}\label{sec:data}
+
+Starship climbs from Texas eastward over the Gulf of Mexico, and its upper stage, the ship,
+stops its engines 8 to 9 minutes after lift-off. The orbital inclination \cite{mcdowell},
+26.3 to $26.8\degr$ for Flights 1 to 13 and $30.5\degr$ for Flights 14 to 16, allows one
+course north and one south of east, and we admit both. Flights 14 and 16 raised the question
+and served to set up the method. Flights 1 and 2 are contrast flights. The first was lost
+early and should show no waves, the second shortly before the planned engine stop and should
+show them. The search and the criteria (Section~\ref{sec:search}) were fixed before any
+seismogram of the other twelve, the test flights, was opened.
+
+We used the vertical motion at 54 stations of seven networks \cite{networks} between
+$1\degr$S and $55\degr$N, $59\degr$W and $118\degr$W. They had been chosen on four days
+without a launch for low noise and even coverage. For each flight 48 to 54 of them have a
+record. The records were converted to ground displacement at periods above 22~s. For
+comparison, every twentieth minute of the three days before and after a flight was treated
+as a lift-off. These comparison times, 377 to 422 per flight and 6653 in all, went through
+the same search. The waves of listed regional earthquakes of magnitude 4.3 or more were left
+out \cite{comcat}.
+
+\section{Search for a source}\label{sec:search}
+
+For each station $i$ we computed the envelope of the ground motion in narrow bands at the
+periods $T=40$, 50, 60 and 75~s, with the weight $\exp[-12(fT-1)^2]$ at the frequency $f$,
+and divided it by its median over 30 minutes on either side. This ratio $C_{iT}$, limited to
+1 to 10, shows a passing wave whatever the station's noise. A source at place $x$ and time
+$t$ has the score
+\begin{equation}\label{eq:score}
+  S(x,t)=\frac{1}{N}\sum_{i,T}\log_{10}C_{iT}\!\left(t+\frac{d_i(x)}{U_T}\right),
+\end{equation}
+where $d_i(x)$ is the distance to the station on a sphere, $U_T$ the speed of waves of
+period $T$, and $N$ the number of terms with data, at least 100 of 216. The speeds are 3.58,
+3.72, 3.80 and 3.82~km/s. We measured them on two earthquakes off Cuba, of magnitude 6.1 and
+4.9, which the search finds 165 and 29~km from their places. We kept the highest score on a
+half-degree grid from $18\degr$ to $31\degr$N and $78\degr$ to $98\degr$W, every 10~s from
+10 to 17 minutes after lift-off.
+
+A flight meets the criteria if this source lies within 300~km of one of its two courses and
+300 to 1300~km from the launch site, and if $p\le 0.01$. Here $p=(1+k)/(1+n)$ for $n$
+comparison times, of which $k$ reach the same score with a source inside the same limits. We
+had set beforehand that nine or more of the twelve test flights would make the waves a rule,
+and six to eight a real effect that does not accompany every flight. We expected ten.
+
+\begin{table}[t]
+\centering
+\caption{Sources of the surface waves for all Starship flights. The column $\pm$ gives the radius in
+km that holds 136 of 200 places found with stations drawn at random, the column Out the distance in
+km to the limits. Ahead and behind: median amplitude at 50~s in nm, scaled to a distance of 1500~km.
+(a) Contrast flight. (b) Waves of the event of Section~\ref{sec:bahamas}. (c) Set-up flight.}
+\label{tab:flights}
+\footnotesize
+\setlength{\tabcolsep}{4.4pt}
+\begin{tabular}{@{}llcrrrrcrlcrr@{}}
+\toprule
+ No. & Lift-off (UT) & \multicolumn{2}{c}{Source time} & \multicolumn{3}{c}{Source place} & Score & Out & \multicolumn{1}{c}{$p$} & Met & Ahead & Behind\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-7}
+ & & UT & min & $\degr$N & $\degr$W & $\pm$ & & & & & & \\
+\midrule
+1$^{\mathrm{a}}$ & 20 Apr 2023, 13:33:09 & \multicolumn{5}{c}{no source found} & 0.13 & & & no & & \\
+2$^{\mathrm{a}}$ & 18 Nov 2023, 13:02:53 & 13:17:50 & 14.9 & 25.0 & 86.0 & 50 & 0.59 &  & 0.0024 & yes & 198 & 25\\
+3 & 14 Mar 2024, 13:25:00 & 13:37:30 & 12.5 & 22.5 & 92.0 & 300 & 0.34 & 24 &  & no & 270 & 15\\
+4 & 6 Jun 2024, 12:50:00 & 13:03:10 & 13.2 & 22.5 & 91.0 & 590 & 0.32 &  & 0.0095 & yes & 248 & 24\\
+5 & 13 Oct 2024, 12:25:00 & 12:40:20 & 15.3 & 24.0 & 85.0 & 120 & 0.34 &  & 0.0048 & yes & 247 & 16\\
+6 & 19 Nov 2024, 22:00:00 & 22:15:10 & 15.2 & 24.0 & 85.5 & 200 & 0.35 &  & 0.0024 & yes & 244 & 16\\
+7$^{\mathrm{b}}$ & 16 Jan 2025, 22:37:00 & 22:54:00 & 17.0 & 23.5 & 78.0 & 60 & 0.64 & 652 &  & no & 107 & 72\\
+8 & 6 Mar 2025, 23:30:31 & 23:46:50 & 16.3 & 25.0 & 84.0 & 70 & 0.53 & 24 &  & no & 152 & 31\\
+9 & 27 May 2025, 23:36:29 & 23:52:30 & 16.0 & 26.0 & 84.5 & 460 & 0.29 &  & 0.0024 & yes & 235 & 43\\
+10 & 26 Aug 2025, 23:30:03 & 23:46:00 & 15.9 & 23.0 & 85.0 & 470 & 0.37 &  & 0.0048 & yes & 231 & 18\\
+11 & 13 Oct 2025, 23:23:45 & 23:39:40 & 15.9 & 23.0 & 85.5 & 300 & 0.37 &  & 0.0024 & yes & 231 & 18\\
+12 & 22 May 2026, 22:30:20 & 22:45:30 & 15.2 & 22.0 & 84.5 & 190 & 0.54 & 59 &  & no & 94 & 36\\
+13 & 24 Jul 2026, 22:51:00 & 23:05:00 & 14.0 & 23.5 & 89.0 & 120 & 0.28 &  & 0.0049 & yes & 146 & 43\\
+14$^{\mathrm{c}}$ & 28 Sep 2026, 12:48:59 & 13:01:20 & 12.3 & 24.0 & 91.5 & 50 & 0.64 &  & 0.0024 & yes & 193 & 25\\
+15 & 13 Nov 2026, 22:47:36 & 23:01:50 & 14.2 & 23.5 & 86.0 & 120 & 0.56 &  & 0.0024 & yes & 193 & 27\\
+16$^{\mathrm{c}}$ & 21 Dec 2026, 21:13:57 & 21:28:10 & 14.2 & 24.0 & 86.0 & 80 & 0.55 &  & 0.0026 & yes & 177 & 34\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Eight of the twelve test flights meet the criteria (Table~\ref{tab:flights},
+Figure~\ref{fig:sources}). Only 6 of their 3342 comparison times reach the same score with a
+source inside the limits. Without regard to the place more do, up to 25 of 410 for Flight
+13. Flights 2, 14 and 16 meet the criteria as well, but the last two had served to set up
+the method. Flight 1 shows no source, since 286 of its 419 comparison times reach its score.
+
+The count of eight is not sharp. With other settings of the search, such as bands 0.6 or 1.4
+times as wide, it is six to eight. Flight 4 is inside the limits by only 8~km. With
+distances on the ellipsoid of the Earth its source moves by one grid step and lies 47~km
+outside, and seven flights remain. Flight 13 lies in the waves of a distant earthquake
+(Section~\ref{sec:cause}). Without these two, six remain, still in the range that we had set
+for a real effect. On the other hand, Flights 3, 8 and 12 miss the limits by less than the
+uncertainty of their places, on the ellipsoid as well. With limits wider by 100~km, which we
+tried afterwards, eleven test flights would meet the criteria, or ten on the ellipsoid. In
+Flight 7 the search finds the event of Section~\ref{sec:bahamas} instead.
+
+Of 400 other minutes of the launch days four meet the criteria, as expected for $p\le0.01$.
+All four come within 43 minutes after distant earthquakes, on the days of Flights 9 and 13.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/sources.pdf}
+\caption{(a) Sources found for Flights 2 to 16. Filled circles meet the criteria, numbered open circles
+lie outside the limits. Lines: southern courses for inclinations of $26.5\degr$ and $30.5\degr$.
+Crosses: the two Lamont-Doherty events. Plus sign: the event of 16 January 2025. (b) Score of each
+flight (circles) and of its comparison times with a source inside the limits (dots).}
+\label{fig:sources}
+\end{figure}
+
+\section{The waves}\label{sec:waves}
+
+The waves are larger ahead of the rocket than behind it. We compared the median amplitude at
+stations within $60\degr$ of the direction of flight with that at stations more than
+$120\degr$ from it (Table~\ref{tab:flights}). An amplitude is the largest within 100~s of
+the expected arrival, with the noise subtracted in quadrature. The ratio is 5.5 to 15.7 in
+seven of the eight flights and 3.4 in Flight 13. Within 150~s it would be 4.9 in Flight 9
+and 2.6 in Flight 13. We had required at least 3 in three quarters of them. In the seven
+flights the wave exceeds three times the noise in 57 of 61 records from stations ahead, but
+only in 23 of 130 from stations behind. Where it was weaker than the noise we took the
+noise, so the ratios are lower limits.
+
+The stations alone do not give such ratios. At 536 comparison times on the second day after
+the flights the ratio has a median of 0.8 and reaches 3 only once. For the two earthquakes
+off Cuba it is 1.0 to 1.6 towards $90\degr$ to $110\degr$, as the flights went. We also
+divided the amplitudes station by station by those of either earthquake, which largely
+removes the effect of the paths. Seven flights then keep ratios of 3.6 to 11.4, but Flight
+13 falls to 1.5 to 1.8. A ratio near 3 proves little, since these two earthquakes and 15
+others reach it in 3 of the 190 directions with five or more stations on both sides. The
+highest is 4.6, for one of the two towards $80\degr$.
+
+We noticed only afterwards that Flights 3 to 6 and 9 to 11 produced nearly the same wave
+(Figure~\ref{fig:waves}). These seven include Flight 3, not Flight 15. At the nine stations
+within $50\degr$ of the mean course the correlation of their ground motion between 40 and
+75~s is 0.94 to 0.98 in all 21 pairs, and with a tenth at $51\degr$ at least 0.86. The
+correlation of Flights 6, 10 and 16 with 576 comparison times is at most 0.57. The wave
+crosses the nine stations at 3.76 to 3.81~km/s. Flights 15 and 16 agree at 0.95, and Flight
+8 agrees with the seven at 0.82 to 0.87. Flights 12 and 13 reach at most 0.44 with any other
+flight.
+
+Flight 7, which the search missed, has the wave of the seven as well. This wave passes
+Florida before the wave of the event near the Bahamas and the Caribbean after it. In these
+parts of the records of six stations the correlation with the seven is 0.83 to 0.87. Flights
+6 and 10 reach at most 0.67 there with 719 comparison times.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/waves.pdf}
+\caption{(a) Vertical ground motion of Flights 3 to 6 and 9 to 11 between 40 and 75~s, scaled to
+1000~km and shifted by up to 32.5~s to match. Zero is the arrival of a wave of 3.75~km/s that leaves the central
+Gulf ($25\degr$N, $88.5\degr$W) 860~s after lift-off. (b) The same hours two days later. (c) Amplitude against
+direction for the average of these flights and for the magnitude 4.9 earthquake off Cuba. The point at
+$-171\degr$ is KVTX in Texas, 38 to 128~s too early.}
+\label{fig:waves}
+\end{figure}
+
+The two Lamont-Doherty events \cite{ldeolist} lie 81 and 230~km from the places of Flights
+14 and 16. The public page covers two weeks, so the first is found only in an archived copy.
+The page and the 104 copies we could read cover no other lift-off, and of their 5660 events
+only these two lie in the Gulf.
+
+In a similar list of the U.S.\ Geological Survey for 2024 and 2025 \cite{yeck2026} we
+expected at least two of Flights 3 to 11 and found none, perhaps because of their size. On
+the scale of the two earthquakes off Cuba, which disagree by 0.4, the eight flights reach
+magnitude 4.7 to 4.9 ahead of the rocket, but only 3.8 to 4.4 over all stations. That list
+has 65 of 112 regional earthquakes of magnitude 4.8 to 5.0, but only 6 of 282 of magnitude
+4.0 to 4.2.
+
+\section{Other explanations and the cause}\label{sec:cause}
+
+No regional earthquake of magnitude 4.3 or more is listed from 43 minutes before to 87
+minutes after any lift-off \cite{comcat}. In the minutes searched the bulletin of the
+International Seismological Centre, not yet complete for 2026, has five smaller ones in
+Mexico and Cuba. Submarine landslides in the Gulf make similar waves \cite{fan2020}, but
+would not follow the launches.
+
+Four flights followed distant earthquakes of magnitude 5.5 to 6.0 within two hours. Their
+waves had passed all stations 46 and 73 minutes before Flights 4 and 9. Flight 16 came 27
+minutes after one in Alaska, but its waves match those of Flight 15. Flight 13, the weakest
+of the eight, came 73 minutes after one at Vanuatu, whose waves alone meet the criteria
+twice.
+
+Searches at the place and time of the launch, the stage separation and the return of the
+first stage find nothing clear, since 56, 99 and 101 of 1089 comparison times reach their
+highest scores. The shock wave of the engine stop would reach the sea near the sources in
+place and time. In the seven flights with nearly the same wave its time seems to follow the
+stop. The engines ran 20 to 33~s longer in Flights 9 to 11 than in Flights 3 to 6, and the
+waves came 22.5 to 32.5~s later. In Flights 7 and 8, however, the engines began to fail 53
+to 81~s earlier than they stopped in Flights 9 to 11, and yet the waves came within 2.5~s of
+theirs, counted from lift-off. The engine stop therefore does not explain the waves.
+
+If the shock wave of the climb presses on the sea and excites the waves, as Donn and Ewing
+proposed, the source lies near the course and acts when the shock wave arrives. We
+calculated this arrival beforehand from the published climb of Flight 3 alone. The shock
+wave moves over the sea at 2.1~km/s 400~km from the site and at 5.3~km/s 1000~km from it, so
+it passes the speed of the surface waves in between. This would explain the larger waves
+ahead. Equal pushes along the course at the calculated times give 50~s waves about 20 times
+larger ahead than behind.
+
+The times fit less well. The eight sources act from 1.4 minutes before to 0.1 minutes after
+the arrival, within the limits that we had set, 2 minutes before and 1 minute after. This is
+a weak test, which 414 of the 1326 comparison times inside the limits of place pass as well.
+Five of the eight are more than half a minute early, which the usual speed of sound does not
+explain.
+
+The pressure seems too low. Barometers in Florida and Yucatan gave a signal in one of 15
+flights, no more than chance, where we had expected five or more. Afterwards we noticed
+similar pulses of 1.0 to 1.1~Pa at TEIG in Yucatan in Flights 13, 14 and 15, the three with
+the least noise of the five examined there. Equally clear pulses occur at 0, 0 and 6 of 434
+comparison times. The three came 3.1 to 3.7 minutes before sound of 0.36~km/s could arrive,
+when our window opened. By a rough estimate, their pressure on a uniform elastic half-space,
+up to 200~km on either side of the course, gives 50~s waves 3 to 7 times smaller than
+observed. Even the shock wave of the Chelyabinsk meteor gave a magnitude of only about 3.7
+\cite{tauzin2013}.
+
+Both objections would weaken if the shock wave outran sound and was stronger below the
+course than beside it. Neither has been measured. A moving pressure wave thus explains the
+direction of the waves, but neither their time nor their strength, and the cause is open.
+
+\section{The event of 16 January 2025 near the Bahamas}\label{sec:bahamas}
+
+The Global CMT catalogue \cite{dziewonski1981,ekstrom2012} has an event of magnitude 4.75 at
+22:54:13 UT, $22.84\degr$N, $76.43\degr$W. This is 17.2 minutes after the lift-off of Flight
+7 and 2125~km from the launch site. The place lies on the southern course. The event was
+located by the same surface-wave detector as the Lamont-Doherty events \cite{ekstrom2006}.
+It rests on surface waves from 81 stations, but on body waves, which cross the interior of
+the Earth, from only two.
+
+The ship sent the last signal 8:26 minutes after lift-off at a height of 146~km
+\cite{mcdowell} and broke apart about three minutes later, descending \cite{spacex2025}. We
+calculated 45 falls from there on, assumed 1050 to 1200~km from the site, with 5.7 to
+6.1~km/s over the ground and a climb of up to 0.2~km/s. Their shock waves reach the sea
+there at minute 16.3 to 18.7. Those within 0.3 minutes of the event began 103 to 118~km up,
+10.9 to 11.6 minutes after lift-off, which includes the break-up. In level flight on the
+published orbit they come 0.3 to 0.7 minutes early.
+
+An earthquake of this size also sends body waves at 2 to 8~Hz. At MTDJ in Jamaica and SDDR
+in the Dominican Republic, 526 and 685~km away, such motion, averaged over 1~s, stays at 1.7
+and 2.3 times the noise. For earthquakes of magnitude 4.3 to 4.9 at 175 to 796~km the median
+there is 56, and 30 of 33 readings reach 10. Three more stations stay below 3, but prove
+little: those in Haiti reach 10 in 2 of 10 earthquake readings, DWPF in Florida has none.
+
+At first this comparison missed our condition that four in five readings of 28 earthquakes
+reach 10. It was 117 of 148, but 117 of 142 without a dead channel. GTBY in Cuba was left
+out, as its record jumps before the event. Grand Turk, over which the debris passed, was
+left out beforehand. It has a small pulse when a wave is due, the more sensitive MTDJ none.
+
+From January 2023 to August 2026 the catalogue has 9415 entries, 364 of them located by the
+surface-wave detector. Between $15\degr$ and $32\degr$N, $70\degr$ and $98\degr$W it has 82.
+This event is the only one located in this way and the only one within 40 minutes after a
+lift-off, so none of the 13 ascents of this period has an entry. For one event at a random
+time the chance is 1 in 3700, and 1 in 45 for any of the 82. The U.S.\ Geological Survey
+lists no such earthquake \cite{comcat}.
+
+The moment tensor of the event has a nearly vertical axis of pressure and two similar values
+across it. The waves therefore go to all sides nearly alike, as from a push from above. The
+event is very probably the shock wave of the falling ship. We do not know whether the fall
+or the break-up made the waves, nor why the ship of Flight 8, also lost in the climb, has no
+entry.
+
+\section{Limitations}\label{sec:limits}
+
+The waves do not show the course of the ship, because the places are uncertain by 50 to
+590~km. That they are larger ahead points to a long or moving source, since a small one at
+rest whose forces rise and fall together sends Rayleigh waves of equal size in opposite
+directions. We have not examined other rockets. A calculation of the excited waves and a
+barometer below the course could show the cause. The result would be wrong if such waves
+came from the Gulf without a launch, or if coming flights showed none.
+
+\section{Data and verification}\label{sec:verification}
+
+The program \code{verify.py} recomputes the numbers in this paper from the files in
+\code{data/} and compares them with the printed values. It starts from ground displacement
+and does not cover the conversion of the recordings, the choice of the stations, the wave
+speeds, the small earthquakes, the shock wave of the engine stop, the estimate of the wave
+size from the pressure and the recording from Grand Turk. The scores of the comparison
+times, of which it recomputes 1089, the first barometer search, the readings of the 28
+earthquakes, the catalogue counts and the arrival of the shock wave are given as tables. The
+expected output is in \code{verification.txt}, and all files are at
+\href{https://github.com/ZachL111/starship-surface-waves}{\mbox{github.com/ZachL111/starship-surface-waves}}.
+
+\paragraph{Data and acknowledgements.} Data were accessed from the NSF NGF data archive
+operated by EarthScope Consortium (NSF award 2435260). The networks are IU, II, US, N4, CU,
+IW, G, AY and CW \cite{networks}. Lift-off times are data from GCAT (J.~McDowell,
+\href{https://planet4589.org/space/gcat}{planet4589.org/\allowbreak space/\allowbreak gcat})
+\cite{mcdowell}, engine stops from SpaceX and Wikipedia. The readings of the Flight 3
+webcast are from \href{https://github.com/meithan/Starship_IFT3}{github.com/\allowbreak
+meithan/\allowbreak Starship\_IFT3}. The small earthquakes are from the On-line Bulletin
+(2026) of the International Seismological Centre,
+\href{https://doi.org/10.31905/D808B830}{doi:10.31905/D808B830}, with procedures in R.~J.
+Willemann and D.~A. Storchak (2001),
+\href{https://doi.org/10.1785/gssrl.72.4.440}{doi:10.1785/gssrl.72.4.440}, the coastlines
+from Natural Earth. Sources, terms and details are in \code{data/README.md}.
+
+\section*{AI assistance and verification}
+
+This is an unrefereed preprint and has not undergone human peer review. Zachary J.\ Lewis is
+the sole author. The author credits Claude Opus 5.6 and Claude Fable 5.2 (Anthropic) as AI
+research assistants. AI tools helped find the waves, write the analysis code and prepare the
+manuscript. The checks in \code{verify.py} cover the arithmetic and the stated comparisons,
+not the correctness of the source data.
+
+{\small
+\begin{thebibliography}{99}
+\bibitem{dalins1974}
+I.~Dalins, V.~M. McCarty, G.~Kaschak, and W.~L. Donn,
+\emph{Investigations of acoustic-seismic effects at long range: early-arriving seismic waves from Apollo 16},
+J.\ Acoust.\ Soc.\ Am.\ \textbf{56} (1974), 1361--1366.
+\href{https://doi.org/10.1121/1.1903450}{doi:10.1121/1.1903450}.
+
+\bibitem{donn1972}
+W.~L. Donn and M.~Ewing,
+\emph{Resonant coupling of ocean Rayleigh waves to atmospheric shock waves from Apollo rockets},
+J.\ Geophys.\ Res.\ \textbf{77} (1972), 7010--7021.
+\href{https://doi.org/10.1029/JB077i035p07010}{doi:10.1029/JB077i035p07010}.
+
+\bibitem{dziewonski1981}
+A.~M. Dziewonski, T.-A. Chou, and J.~H. Woodhouse,
+\emph{Determination of earthquake source parameters from waveform data for studies of global and regional seismicity},
+J.\ Geophys.\ Res.\ \textbf{86} (1981), 2825--2852.
+\href{https://doi.org/10.1029/JB086iB04p02825}{doi:10.1029/JB086iB04p02825}.
+
+\bibitem{ekstrom2006}
+G.~Ekstr\"om,
+\emph{Global Detection and Location of Seismic Sources by Using Surface Waves},
+Bull.\ \mbox{Seismol.}\ Soc.\ Am.\ \textbf{96} (2006), 1201--1212.
+\href{https://doi.org/10.1785/0120050175}{doi:10.1785/0120050175}.
+
+\bibitem{ekstrom2012}
+G.~Ekstr\"om, M.~Nettles, and A.~M. Dziewo\'nski,
+\emph{The global CMT project 2004--2010: Centroid-moment tensors for 13,017 earthquakes},
+Phys.\ Earth Planet.\ Inter.\ \textbf{200--201} (2012), 1--9.
+\href{https://doi.org/10.1016/j.pepi.2012.04.002}{doi:10.1016/\allowbreak j.pepi.\allowbreak 2012.\allowbreak 04.002}.
+
+\bibitem{fan2020}
+W.~Fan, J.~J. McGuire, and P.~M. Shearer,
+\emph{Abundant Spontaneous and Dynamically Triggered Submarine Landslides in the Gulf of Mexico},
+Geophys.\ Res.\ Lett.\ \textbf{47} (2020), e2020GL087213.
+\href{https://doi.org/10.1029/2020GL087213}{doi:10.1029/2020GL087213}.
+
+\bibitem{fernando2026}
+B.~Fernando and C.~Charalambous,
+\emph{Reentry and disintegration dynamics of space debris tracked using seismic data},
+Science \textbf{391} (2026), 412--416.
+\href{https://doi.org/10.1126/science.adz4676}{doi:10.1126/science.adz4676}.
+
+\bibitem{kanamori1992}
+H.~Kanamori, J.~Mori, B.~Sturtevant, D.~L. Anderson, and T.~Heaton,
+\emph{Seismic excitation by space shuttles},
+Shock Waves \textbf{2} (1992), 89--96.
+\href{https://doi.org/10.1007/BF01415896}{doi:10.1007/BF01415896}.
+
+\bibitem{ldeolist}
+Lamont-Doherty Earth Observatory, Columbia University,
+\emph{Surface Wave Detections and Locations},
+\href{https://www.ldeo.columbia.edu/~ekstrom/Research/SWD/current/RADB_SWD_grd.html}{current list}, read 24 December 2026, and
+\href{https://web.archive.org/web/20261002225216/https://www.ldeo.columbia.edu/~ekstrom/Research/SWD/current/RADB_SWD_grd.html}{Internet Archive copy of 2 October 2026}.
+
+\bibitem{mcdowell}
+J.~C. McDowell,
+\emph{General Catalog of Artificial Space Objects}, release 1.8.9,
+\href{https://planet4589.org/space/gcat}{planet4589.org/\allowbreak space/gcat}, read 24 December 2026, and
+\emph{Jonathan's Space Report}, no.~841 (23 January 2025),
+\href{https://planet4589.org/space/jsr/back/news.841.txt}{planet4589.org/space/jsr/back/news.841.txt}.
+
+\bibitem{pilger2026}
+C.~Pilger and P.~Hupe,
+\emph{Infrasound detection highlights of rockets from and to space},
+EGU General Assembly 2026, EGU26-4824 (2026).
+\href{https://doi.org/10.5194/egusphere-egu26-4824}{doi:10.5194/egusphere-egu26-4824}.
+
+\bibitem{networks}
+Networks:
+IU, \emph{Global Seismograph Network (GSN -- IRIS/USGS)} (1988), \href{https://doi.org/10.7914/SN/IU}{doi:10.7914/SN/IU};
+N4, \emph{Central and Eastern US Network} (2013), \href{https://doi.org/10.7914/SN/N4}{doi:10.7914/SN/N4};
+US, \emph{United States National Seismic Network} (1990), \href{https://doi.org/10.7914/SN/US}{doi:10.7914/SN/US};
+CU, \emph{Caribbean Network} (2006), \href{https://doi.org/10.7914/SN/CU}{doi:10.7914/SN/CU};
+IW, \emph{Intermountain West Seismic Network} (2003), \href{https://doi.org/10.7914/SN/IW}{doi:10.7914/SN/IW}, all five Albuquerque Seismological Laboratory/USGS;
+II, EarthScope Consortium, \emph{Global Seismograph Network -- II} (1986), \href{https://doi.org/10.7914/SN/II}{doi:10.7914/SN/II};
+G, Institut de physique du globe de Paris (IPGP) and \'Ecole et Observatoire des sciences de la Terre de Strasbourg (EOST), \emph{GEOSCOPE, French Global Network of broad band seismic stations} (1982), \href{https://doi.org/10.18715/GEOSCOPE.G}{doi:10.18715/GEOSCOPE.G};
+CW, National Centre for Seismological Research (CENAIS Cuba), \emph{Servicio Sismologico Nacional de Cuba} (1998), \href{https://doi.org/10.7914/SN/CW}{doi:10.7914/SN/CW};
+AY, Bureau of Mines and Energy, Haiti, \emph{Haitian Seismic Network}, \href{https://www.fdsn.org/networks/detail/AY/}{fdsn.org/networks/detail/AY}.
+
+\bibitem{spacex2025}
+SpaceX,
+\emph{New Year. New Ship. New Lessons.}, report on Flight~7, 24 February 2025.
+\href{https://www.spacex.com/updates/\#flight-7-report}{spacex.com/updates}.
+
+\bibitem{tauzin2013}
+B.~Tauzin, E.~Debayle, C.~Quantin, and N.~Coltice,
+\emph{Seismoacoustic coupling induced by the breakup of the 15 February 2013 Chelyabinsk meteor},
+Geophys.\ Res.\ Lett.\ \textbf{40} (2013), 3522--3526.
+\href{https://doi.org/10.1002/grl.50683}{doi:10.1002/grl.50683}.
+
+\bibitem{comcat}
+U.S. Geological Survey,
+\emph{Advanced National Seismic System (ANSS) Comprehensive Catalog of Earthquake Events and Products} (2017).
+\href{https://doi.org/10.5066/F7MS3QZH}{doi:10.5066/F7MS3QZH}, read 24 December 2026.
+
+\bibitem{villagomez2026}
+J.~Villagomez et al.,
+\emph{Seismic Signals of the 19 November 2024 SpaceX Starship Flight 6 Test in Boca Chica, Texas},
+Seismol.\ Res.\ Lett., published online 2 December 2026.
+\href{https://doi.org/10.1785/0220260136}{doi:10.1785/0220260136}.
+
+\bibitem{wattles2025}
+J.~Wattles and K.~Fatahi,
+\emph{Regulators are investigating reports of property damage from SpaceX Starship's explosion},
+CNN, 17 January 2025,
+\href{https://www.yahoo.com/news/regulators-investigating-reports-property-damage-201307473.html}{copy at yahoo.com}, read 24 December 2026.
+
+\bibitem{yeck2026}
+W.~L. Yeck et al.,
+\emph{Global Long-Period Detection and Location Using Surface-Wave Phase Compaction at the U.S. Geological Survey National Earthquake Information Center},
+Seismol.\ Res.\ Lett.\ \textbf{98} (2027), 278--294, published online 4 December 2026.
+\href{https://doi.org/10.1785/0220260258}{doi:10.1785/0220260258}.
+
+\end{thebibliography}
+}
+
+\end{document}

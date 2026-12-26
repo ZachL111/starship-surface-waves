@@ -1,0 +1,149 @@
+time_ut,magnitude,latitude,longitude,place,network,station,ratio,dead_channel
+2024-10-11T15:26:06,4.4,17.6286,-83.0869,"239 km NNE of Barra Patuca, Honduras",CU,GTBY,36.3,no
+2024-10-11T15:26:06,4.4,17.6286,-83.0869,"239 km NNE of Barra Patuca, Honduras",CU,MTDJ,31.7,no
+2024-10-11T15:26:06,4.4,17.6286,-83.0869,"239 km NNE of Barra Patuca, Honduras",CW,CCCC,28.5,no
+2024-10-11T15:26:06,4.4,17.6286,-83.0869,"239 km NNE of Barra Patuca, Honduras",CW,MARV,39.4,no
+2024-10-11T15:26:06,4.4,17.6286,-83.0869,"239 km NNE of Barra Patuca, Honduras",CW,CHIV,20.4,no
+2024-10-11T15:26:06,4.4,17.6286,-83.0869,"239 km NNE of Barra Patuca, Honduras",CW,CAIB,16.4,no
+2024-10-11T15:40:45,4.7,17.5149,-83.2433,"219 km NNE of Barra Patuca, Honduras",CU,GTBY,130.2,no
+2024-10-11T15:40:45,4.7,17.5149,-83.2433,"219 km NNE of Barra Patuca, Honduras",CU,MTDJ,60.8,no
+2024-10-11T15:40:45,4.7,17.5149,-83.2433,"219 km NNE of Barra Patuca, Honduras",CW,CCCC,44.3,no
+2024-10-11T15:40:45,4.7,17.5149,-83.2433,"219 km NNE of Barra Patuca, Honduras",CW,MARV,71.0,no
+2024-10-11T15:40:45,4.7,17.5149,-83.2433,"219 km NNE of Barra Patuca, Honduras",CW,CHIV,28.4,no
+2024-10-11T15:40:45,4.7,17.5149,-83.2433,"219 km NNE of Barra Patuca, Honduras",CW,CAIB,23.4,no
+2024-10-14T16:24:25,4.3,19.259,-70.0549,"6 km NNW of Castillo, Dominican Republic",CU,GTBY,157.0,no
+2024-10-14T16:24:25,4.3,19.259,-70.0549,"6 km NNW of Castillo, Dominican Republic",CU,MTDJ,46.4,no
+2024-10-14T16:24:25,4.3,19.259,-70.0549,"6 km NNW of Castillo, Dominican Republic",CW,CCCC,160.6,no
+2024-10-14T16:24:25,4.3,19.259,-70.0549,"6 km NNW of Castillo, Dominican Republic",CW,NMDO,228.2,no
+2024-10-14T16:24:25,4.3,19.259,-70.0549,"6 km NNW of Castillo, Dominican Republic",CW,QMBU,816.2,no
+2024-10-14T16:24:25,4.3,19.259,-70.0549,"6 km NNW of Castillo, Dominican Republic",CW,MARV,123.0,no
+2024-10-14T16:24:25,4.3,19.259,-70.0549,"6 km NNW of Castillo, Dominican Republic",CW,CHIV,42.4,no
+2024-10-14T16:24:25,4.3,19.259,-70.0549,"6 km NNW of Castillo, Dominican Republic",AY,MSNH,5.9,no
+2024-10-14T16:24:25,4.3,19.259,-70.0549,"6 km NNW of Castillo, Dominican Republic",AY,CAPH,60.5,no
+2024-10-17T14:50:32,4.6,19.7131,-75.9796,"37 km S of El Cobre, Cuba",CU,MTDJ,503.6,no
+2024-10-17T14:50:32,4.6,19.7131,-75.9796,"37 km S of El Cobre, Cuba",CU,SDDR,89.8,no
+2024-10-17T14:50:32,4.6,19.7131,-75.9796,"37 km S of El Cobre, Cuba",CW,CCCC,2698.6,no
+2024-10-17T14:50:32,4.6,19.7131,-75.9796,"37 km S of El Cobre, Cuba",CW,CAIB,121.3,no
+2024-11-08T00:04:56,4.3,15.6306,-72.6253,"273 km SSW of Oviedo, Dominican Republic",CU,GTBY,174.8,no
+2024-11-08T00:04:56,4.3,15.6306,-72.6253,"273 km SSW of Oviedo, Dominican Republic",CU,MTDJ,128.0,no
+2024-11-08T00:04:56,4.3,15.6306,-72.6253,"273 km SSW of Oviedo, Dominican Republic",CU,SDDR,157.5,no
+2024-11-08T00:04:56,4.3,15.6306,-72.6253,"273 km SSW of Oviedo, Dominican Republic",CW,CCCC,206.3,no
+2024-11-08T00:04:56,4.3,15.6306,-72.6253,"273 km SSW of Oviedo, Dominican Republic",CW,NMDO,79.0,no
+2024-11-08T00:04:56,4.3,15.6306,-72.6253,"273 km SSW of Oviedo, Dominican Republic",CW,CHIV,163.6,no
+2024-11-10T18:36:43,4.3,19.7487,-77.1074,"49 km SSW of Bartolomé Masó, Cuba",CU,GTBY,469.9,no
+2024-11-10T18:36:43,4.3,19.7487,-77.1074,"49 km SSW of Bartolomé Masó, Cuba",CU,MTDJ,221.0,no
+2024-11-10T18:36:43,4.3,19.7487,-77.1074,"49 km SSW of Bartolomé Masó, Cuba",CU,SDDR,37.7,no
+2024-11-10T18:36:43,4.3,19.7487,-77.1074,"49 km SSW of Bartolomé Masó, Cuba",CW,CCCC,894.9,no
+2024-11-10T18:36:43,4.3,19.7487,-77.1074,"49 km SSW of Bartolomé Masó, Cuba",CW,NMDO,209.9,no
+2024-11-10T18:36:43,4.3,19.7487,-77.1074,"49 km SSW of Bartolomé Masó, Cuba",CW,QMBU,349.0,no
+2024-11-10T18:36:43,4.3,19.7487,-77.1074,"49 km SSW of Bartolomé Masó, Cuba",CW,CAIB,135.7,no
+2024-11-10T18:45:37,4.6,19.7614,-77.1136,"48 km SSW of Bartolomé Masó, Cuba",CU,GTBY,383.0,no
+2024-11-10T18:45:37,4.6,19.7614,-77.1136,"48 km SSW of Bartolomé Masó, Cuba",CU,MTDJ,297.9,no
+2024-11-10T18:45:37,4.6,19.7614,-77.1136,"48 km SSW of Bartolomé Masó, Cuba",CU,SDDR,58.5,no
+2024-11-10T18:45:37,4.6,19.7614,-77.1136,"48 km SSW of Bartolomé Masó, Cuba",CW,CCCC,751.6,no
+2024-11-10T18:45:37,4.6,19.7614,-77.1136,"48 km SSW of Bartolomé Masó, Cuba",CW,NMDO,362.5,no
+2024-11-10T18:45:37,4.6,19.7614,-77.1136,"48 km SSW of Bartolomé Masó, Cuba",CW,QMBU,247.3,no
+2024-11-10T18:45:37,4.6,19.7614,-77.1136,"48 km SSW of Bartolomé Masó, Cuba",CW,CAIB,151.3,no
+2024-11-25T06:52:49,4.3,19.8554,-77.0641,"36 km SSW of Bartolomé Masó, Cuba",CU,GTBY,1589.4,no
+2024-11-25T06:52:49,4.3,19.8554,-77.0641,"36 km SSW of Bartolomé Masó, Cuba",CU,MTDJ,605.3,no
+2024-11-25T06:52:49,4.3,19.8554,-77.0641,"36 km SSW of Bartolomé Masó, Cuba",CU,SDDR,14.9,no
+2024-11-25T06:52:49,4.3,19.8554,-77.0641,"36 km SSW of Bartolomé Masó, Cuba",CW,CCCC,3533.2,no
+2024-11-25T06:52:49,4.3,19.8554,-77.0641,"36 km SSW of Bartolomé Masó, Cuba",CW,NMDO,241.7,no
+2024-11-25T06:52:49,4.3,19.8554,-77.0641,"36 km SSW of Bartolomé Masó, Cuba",CW,QMBU,1102.9,no
+2024-11-25T06:52:49,4.3,19.8554,-77.0641,"36 km SSW of Bartolomé Masó, Cuba",CW,CAIB,243.6,no
+2024-11-25T06:52:49,4.3,19.8554,-77.0641,"36 km SSW of Bartolomé Masó, Cuba",AY,CAPH,8.2,no
+2025-02-08T02:22:56,4.3,18.8141,-81.7688,"66 km SW of George Town, Cayman Islands",CU,GTBY,47.6,no
+2025-02-08T02:22:56,4.3,18.8141,-81.7688,"66 km SW of George Town, Cayman Islands",CU,MTDJ,284.6,no
+2025-02-08T23:40:22,4.4,17.5615,-82.584,"229 km SSW of George Town, Cayman Islands",CU,GTBY,1.6,no
+2025-02-08T23:40:22,4.4,17.5615,-82.584,"229 km SSW of George Town, Cayman Islands",CU,MTDJ,4.6,no
+2025-02-08T23:51:06,4.8,17.5799,-83.1814,"229 km NNE of Barra Patuca, Honduras",CU,GTBY,76.0,no
+2025-02-08T23:51:06,4.8,17.5799,-83.1814,"229 km NNE of Barra Patuca, Honduras",CU,MTDJ,29.8,no
+2025-02-09T00:06:55,4.3,17.5202,-82.9683,"236 km NE of Barra Patuca, Honduras",CU,GTBY,40.9,no
+2025-02-09T00:06:55,4.3,17.5202,-82.9683,"236 km NE of Barra Patuca, Honduras",CU,MTDJ,39.8,no
+2025-02-09T00:16:33,4.3,17.8181,-82.0498,"177 km SSW of George Town, Cayman Islands",CU,GTBY,64.1,no
+2025-02-09T00:16:33,4.3,17.8181,-82.0498,"177 km SSW of George Town, Cayman Islands",CU,MTDJ,34.6,no
+2025-02-09T08:21:29,4.6,17.6485,-82.7748,"233 km SW of George Town, Cayman Islands",CU,GTBY,87.7,no
+2025-02-09T08:21:29,4.6,17.6485,-82.7748,"233 km SW of George Town, Cayman Islands",CU,MTDJ,94.1,no
+2025-02-09T08:21:29,4.6,17.6485,-82.7748,"233 km SW of George Town, Cayman Islands",CW,CHIV,20.6,no
+2025-02-09T09:14:08,4.8,17.5509,-82.9082,"243 km NE of Barra Patuca, Honduras",CU,GTBY,56.8,no
+2025-02-09T09:14:08,4.8,17.5509,-82.9082,"243 km NE of Barra Patuca, Honduras",CU,MTDJ,62.8,no
+2025-02-09T09:14:08,4.8,17.5509,-82.9082,"243 km NE of Barra Patuca, Honduras",CW,CHIV,20.4,no
+2025-02-10T22:31:36,4.3,17.5527,-83.1104,"230 km NNE of Barra Patuca, Honduras",CU,GTBY,5.4,no
+2025-02-10T22:31:36,4.3,17.5527,-83.1104,"230 km NNE of Barra Patuca, Honduras",CU,MTDJ,3.4,no
+2025-02-10T22:31:36,4.3,17.5527,-83.1104,"230 km NNE of Barra Patuca, Honduras",CW,CHIV,4.5,no
+2025-02-12T22:10:36,4.8,17.5007,-83.3888,"211 km NNE of Barra Patuca, Honduras",CU,MTDJ,29.5,no
+2025-02-12T22:10:36,4.8,17.5007,-83.3888,"211 km NNE of Barra Patuca, Honduras",CW,CCCC,40.2,no
+2025-02-12T22:10:36,4.8,17.5007,-83.3888,"211 km NNE of Barra Patuca, Honduras",CW,MARV,,yes
+2025-02-12T22:10:36,4.8,17.5007,-83.3888,"211 km NNE of Barra Patuca, Honduras",CW,CHIV,10.1,no
+2025-02-12T22:10:36,4.8,17.5007,-83.3888,"211 km NNE of Barra Patuca, Honduras",CW,CAIB,25.9,no
+2025-02-14T07:26:23,4.7,17.4805,-83.29,"214 km NNE of Barra Patuca, Honduras",CU,MTDJ,25.1,no
+2025-02-14T07:26:23,4.7,17.4805,-83.29,"214 km NNE of Barra Patuca, Honduras",CW,CCCC,31.6,no
+2025-02-14T07:26:23,4.7,17.4805,-83.29,"214 km NNE of Barra Patuca, Honduras",CW,CHIV,7.0,no
+2025-02-14T07:26:23,4.7,17.4805,-83.29,"214 km NNE of Barra Patuca, Honduras",CW,CAIB,35.7,no
+2025-02-14T10:38:54,4.4,17.4764,-83.2319,"216 km NNE of Barra Patuca, Honduras",CU,GTBY,50.1,no
+2025-02-14T10:38:54,4.4,17.4764,-83.2319,"216 km NNE of Barra Patuca, Honduras",CU,MTDJ,29.5,no
+2025-02-14T10:38:54,4.4,17.4764,-83.2319,"216 km NNE of Barra Patuca, Honduras",CW,CCCC,49.0,no
+2025-02-14T10:38:54,4.4,17.4764,-83.2319,"216 km NNE of Barra Patuca, Honduras",CW,CHIV,8.0,no
+2025-02-14T10:38:54,4.4,17.4764,-83.2319,"216 km NNE of Barra Patuca, Honduras",CW,CAIB,29.1,no
+2025-02-22T20:31:32,4.3,17.6863,-82.2717,"200 km SSW of George Town, Cayman Islands",CU,GTBY,35.7,no
+2025-02-22T20:31:32,4.3,17.6863,-82.2717,"200 km SSW of George Town, Cayman Islands",CU,MTDJ,103.2,no
+2025-02-22T20:31:32,4.3,17.6863,-82.2717,"200 km SSW of George Town, Cayman Islands",CW,CCCC,94.8,no
+2025-02-22T20:31:32,4.3,17.6863,-82.2717,"200 km SSW of George Town, Cayman Islands",CW,NMDO,11.5,no
+2025-02-22T20:31:32,4.3,17.6863,-82.2717,"200 km SSW of George Town, Cayman Islands",CW,MASC,10.4,no
+2025-02-22T20:31:32,4.3,17.6863,-82.2717,"200 km SSW of George Town, Cayman Islands",CW,MARV,,yes
+2025-02-22T20:31:32,4.3,17.6863,-82.2717,"200 km SSW of George Town, Cayman Islands",CW,CHIV,34.8,no
+2025-02-22T20:31:32,4.3,17.6863,-82.2717,"200 km SSW of George Town, Cayman Islands",CW,CAIB,50.6,no
+2025-02-24T00:30:05,4.9,17.9638,-83.1728,"239 km SW of George Town, Cayman Islands",CU,GTBY,109.5,no
+2025-02-24T00:30:05,4.9,17.9638,-83.1728,"239 km SW of George Town, Cayman Islands",CU,MTDJ,38.7,no
+2025-02-24T00:30:05,4.9,17.9638,-83.1728,"239 km SW of George Town, Cayman Islands",CW,CCCC,40.0,no
+2025-02-24T00:30:05,4.9,17.9638,-83.1728,"239 km SW of George Town, Cayman Islands",CW,CHIV,31.9,no
+2025-02-24T00:30:05,4.9,17.9638,-83.1728,"239 km SW of George Town, Cayman Islands",CW,CAIB,36.3,no
+2025-03-02T12:40:21,4.52,19.4435,-67.869,"110 km NNE of Punta Cana, Dominican Republic",CU,GTBY,27.5,no
+2025-03-02T12:40:21,4.52,19.4435,-67.869,"110 km NNE of Punta Cana, Dominican Republic",CU,SDDR,1841.8,no
+2025-03-02T12:40:21,4.52,19.4435,-67.869,"110 km NNE of Punta Cana, Dominican Republic",CW,NMDO,21.5,no
+2025-03-02T12:40:21,4.52,19.4435,-67.869,"110 km NNE of Punta Cana, Dominican Republic",CW,QMBU,198.3,no
+2025-03-02T12:40:21,4.52,19.4435,-67.869,"110 km NNE of Punta Cana, Dominican Republic",CW,MASC,53.7,no
+2025-03-02T12:40:21,4.52,19.4435,-67.869,"110 km NNE of Punta Cana, Dominican Republic",CW,MARV,0.8,no
+2025-03-02T12:40:21,4.52,19.4435,-67.869,"110 km NNE of Punta Cana, Dominican Republic",CW,CHIV,13.8,no
+2025-03-02T12:40:21,4.52,19.4435,-67.869,"110 km NNE of Punta Cana, Dominican Republic",AY,MSNH,28.6,no
+2025-03-02T12:40:21,4.52,19.4435,-67.869,"110 km NNE of Punta Cana, Dominican Republic",AY,CAPH,7.4,no
+2025-03-05T03:29:30,4.3,17.5814,-83.4287,"217 km NNE of Barra Patuca, Honduras",CU,MTDJ,55.8,no
+2025-03-05T03:29:30,4.3,17.5814,-83.4287,"217 km NNE of Barra Patuca, Honduras",CW,CCCC,78.3,no
+2025-03-05T03:29:30,4.3,17.5814,-83.4287,"217 km NNE of Barra Patuca, Honduras",CW,CHIV,26.6,no
+2025-03-05T03:29:30,4.3,17.5814,-83.4287,"217 km NNE of Barra Patuca, Honduras",CW,CAIB,60.7,no
+2025-03-05T15:51:02,4.6,17.3961,-83.2997,"205 km NNE of Barra Patuca, Honduras",CU,MTDJ,39.0,no
+2025-03-05T15:51:02,4.6,17.3961,-83.2997,"205 km NNE of Barra Patuca, Honduras",CW,CCCC,26.2,no
+2025-03-05T15:51:02,4.6,17.3961,-83.2997,"205 km NNE of Barra Patuca, Honduras",CW,MARV,,yes
+2025-03-05T15:51:02,4.6,17.3961,-83.2997,"205 km NNE of Barra Patuca, Honduras",CW,CHIV,14.4,no
+2025-03-05T15:51:02,4.6,17.3961,-83.2997,"205 km NNE of Barra Patuca, Honduras",CW,CAIB,6.4,no
+2025-03-09T13:47:51,4.32,18.3311,-68.589,"5 km SSE of Boca de Yuma, Dominican Republic",CU,GTBY,9.3,no
+2025-03-09T13:47:51,4.32,18.3311,-68.589,"5 km SSE of Boca de Yuma, Dominican Republic",CU,SDDR,280.0,no
+2025-03-09T13:47:51,4.32,18.3311,-68.589,"5 km SSE of Boca de Yuma, Dominican Republic",CW,NMDO,15.5,no
+2025-03-09T13:47:51,4.32,18.3311,-68.589,"5 km SSE of Boca de Yuma, Dominican Republic",CW,QMBU,41.1,no
+2025-03-09T13:47:51,4.32,18.3311,-68.589,"5 km SSE of Boca de Yuma, Dominican Republic",CW,MASC,11.7,no
+2025-03-09T13:47:51,4.32,18.3311,-68.589,"5 km SSE of Boca de Yuma, Dominican Republic",CW,MARV,,yes
+2025-03-09T13:47:51,4.32,18.3311,-68.589,"5 km SSE of Boca de Yuma, Dominican Republic",CW,CHIV,3.8,no
+2025-03-09T13:47:51,4.32,18.3311,-68.589,"5 km SSE of Boca de Yuma, Dominican Republic",AY,MSNH,7.5,no
+2025-03-12T19:00:33,4.3,17.7756,-82.5673,"209 km SW of George Town, Cayman Islands",CU,GTBY,13.3,no
+2025-03-12T19:00:33,4.3,17.7756,-82.5673,"209 km SW of George Town, Cayman Islands",CU,MTDJ,14.2,no
+2025-03-12T19:00:33,4.3,17.7756,-82.5673,"209 km SW of George Town, Cayman Islands",CW,CCCC,21.5,no
+2025-03-12T19:00:33,4.3,17.7756,-82.5673,"209 km SW of George Town, Cayman Islands",CW,NMDO,5.6,no
+2025-03-12T19:00:33,4.3,17.7756,-82.5673,"209 km SW of George Town, Cayman Islands",CW,QMBU,27.8,no
+2025-03-12T19:00:33,4.3,17.7756,-82.5673,"209 km SW of George Town, Cayman Islands",CW,MARV,,yes
+2025-03-12T19:00:33,4.3,17.7756,-82.5673,"209 km SW of George Town, Cayman Islands",CW,CHIV,15.6,no
+2025-03-12T19:00:33,4.3,17.7756,-82.5673,"209 km SW of George Town, Cayman Islands",CW,CAIB,18.6,no
+2025-03-19T16:52:34,4.4,18.3197,-71.2306,"5 km SSW of La Uvilla, Dominican Republic",CU,GTBY,13.2,no
+2025-03-19T16:52:34,4.4,18.3197,-71.2306,"5 km SSW of La Uvilla, Dominican Republic",CU,MTDJ,4.5,no
+2025-03-19T16:52:34,4.4,18.3197,-71.2306,"5 km SSW of La Uvilla, Dominican Republic",CW,CCCC,8.9,no
+2025-03-19T16:52:34,4.4,18.3197,-71.2306,"5 km SSW of La Uvilla, Dominican Republic",CW,NMDO,12.5,no
+2025-03-19T16:52:34,4.4,18.3197,-71.2306,"5 km SSW of La Uvilla, Dominican Republic",CW,MASC,23.0,no
+2025-03-19T16:52:34,4.4,18.3197,-71.2306,"5 km SSW of La Uvilla, Dominican Republic",CW,MARV,,yes
+2025-03-19T16:52:34,4.4,18.3197,-71.2306,"5 km SSW of La Uvilla, Dominican Republic",CW,CHIV,9.3,no
+2025-03-19T16:52:34,4.4,18.3197,-71.2306,"5 km SSW of La Uvilla, Dominican Republic",AY,MSNH,2.5,no
+2025-03-19T16:52:34,4.4,18.3197,-71.2306,"5 km SSW of La Uvilla, Dominican Republic",AY,CAPH,2.8,no
+2025-03-20T09:06:24,4.4,17.992,-66.809,"1 km ESE of Indios, Puerto Rico",CU,GTBY,5.5,no
+2025-03-20T09:06:24,4.4,17.992,-66.809,"1 km ESE of Indios, Puerto Rico",CU,SDDR,57.2,no
+2025-03-20T09:06:24,4.4,17.992,-66.809,"1 km ESE of Indios, Puerto Rico",CW,QMBU,28.1,no
+2025-03-20T09:06:24,4.4,17.992,-66.809,"1 km ESE of Indios, Puerto Rico",CW,MASC,5.2,no
+2025-03-20T09:06:24,4.4,17.992,-66.809,"1 km ESE of Indios, Puerto Rico",AY,MSNH,4.0,no
+2025-03-20T09:06:24,4.4,17.992,-66.809,"1 km ESE of Indios, Puerto Rico",AY,CAPH,2.5,no
